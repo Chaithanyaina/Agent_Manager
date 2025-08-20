@@ -1,6 +1,6 @@
 # 🚀 AgentFlow: MERN Stack Task Distribution App
 
-![AgentFlow Banner](https://img.shields.io/badge/MERN-Stack-blue?style=for-the-badge&logo=react&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge) ![Version](https://img.shields.io/badge/Version-1.0.0-orange?style=for-the-badge)
+![AgentFlow Banner](https://img.shields.io/badge/MERN-Stack-blue?style=for-the-badge&logo=react&logoColor=white)
 
 **AgentFlow** is a powerful full-stack web application built with the MERN stack (MongoDB, Express.js, React.js, Node.js) designed for administrators to manage a team of agents and efficiently distribute tasks. The application features secure admin authentication, agent management capabilities, and a seamless process for uploading customer lists (via CSV/XLSX) which are automatically and evenly distributed among available agents.
 
@@ -10,7 +10,7 @@
 
 | Resource | Link |
 |----------|------|
-| **🌍 Live Application** | [View Deployed App](https://your-app.vercel.app)
+| **🌍 Live Application** | [View Deployed App](https://agent-manager-six.vercel.app/)
 
 ---
 
